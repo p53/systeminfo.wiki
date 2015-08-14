@@ -5,13 +5,14 @@ utility for viewing information about several types of hardware in different out
 ## Features:
 
 - supported hw types:
-    * system
+    * system - summary of info about system
+    * pci
     * cpu
     * memory
     * disk
     * tape
-    * eth
-    * fcms
+    * eth - ethernet devices
+    * fcms - fibre channel cards
 
 - supported output formats:
     * summary
@@ -20,6 +21,7 @@ utility for viewing information about several types of hardware in different out
     * parsable
 
 ## Requirements:
+
     * python-gudev
     * python-dbus
     * python-dmidecode
